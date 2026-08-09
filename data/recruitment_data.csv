@@ -1,0 +1,101 @@
+Candidate_ID,Role,Department,Hiring_Source,Recruiter,Applied_Date,Screened_Date,Interview_1_Date,Interview_2_Date,Offer_Date,Joining_Date,Salary,Recruiter_Hours,Recruitment_Cost
+C001,Marketing Specialist,Marketing,Referral,Recruiter B,2025-01-15,,,,,,74732,22,1496
+C002,Software Engineer,IT,Agency,Recruiter C,2025-03-16,,,,,,74131,9,477
+C003,Data Analyst,Analytics,Careers Page,Recruiter A,2025-03-29,,,,,,86101,3,150
+C004,Data Analyst,Analytics,Referral,Recruiter A,2025-01-22,2025-01-26,2025-02-02,2025-02-09,2025-02-13,2025-03-01,86886,21,672
+C005,Marketing Specialist,Marketing,Agency,Recruiter B,2025-03-14,2025-03-18,,,,,73021,19,722
+C006,Data Analyst,Analytics,Careers Page,Recruiter B,2025-03-25,2025-03-29,,,,,89900,9,576
+C007,Sales Executive,Sales,LinkedIn,Recruiter C,2025-02-19,2025-02-21,2025-02-24,2025-03-01,2025-03-04,2025-03-18,56557,5,215
+C008,HR Specialist,HR,Referral,Recruiter C,2025-03-03,2025-03-05,2025-03-07,2025-03-12,,,69099,14,812
+C009,HR Specialist,HR,Careers Page,Recruiter D,2025-03-30,,,,,,84615,2,74
+C010,Software Engineer,IT,Agency,Recruiter B,2025-03-22,,,,,,42666,6,408
+C011,Sales Executive,Sales,LinkedIn,Recruiter D,2025-01-07,,,,,,43067,3,186
+C012,Software Engineer,IT,Careers Page,Recruiter C,2025-02-13,2025-02-14,,,,,62482,6,258
+C013,Marketing Specialist,Marketing,LinkedIn,Recruiter C,2025-03-31,2025-04-02,2025-04-05,2025-04-10,,,80636,20,1220
+C014,Sales Executive,Sales,LinkedIn,Recruiter C,2025-01-04,,,,,,70342,8,352
+C015,Sales Executive,Sales,Careers Page,Recruiter D,2025-01-13,2025-01-18,2025-01-25,2025-01-27,,,74020,7,399
+C016,Sales Executive,Sales,Referral,Recruiter A,2025-03-25,,,,,,51834,24,1368
+C017,HR Specialist,HR,LinkedIn,Recruiter D,2025-01-27,2025-01-28,,,,,39474,8,280
+C018,HR Specialist,HR,Agency,Recruiter B,2025-03-03,2025-03-09,2025-03-11,2025-03-16,,,84384,18,738
+C019,Software Engineer,IT,Naukri,Recruiter C,2025-02-25,2025-02-26,2025-02-28,2025-03-04,2025-03-07,2025-03-16,80859,7,427
+C020,Software Engineer,IT,Referral,Recruiter B,2025-02-25,2025-03-02,,,,,82083,3,105
+C021,HR Specialist,HR,Agency,Recruiter D,2025-03-14,2025-03-17,2025-03-20,2025-03-24,2025-03-28,2025-04-05,32911,8,496
+C022,HR Specialist,HR,Naukri,Recruiter B,2025-01-11,2025-01-17,2025-01-20,,,,60306,8,360
+C023,Sales Executive,Sales,LinkedIn,Recruiter C,2025-03-01,2025-03-07,,,,,50932,6,366
+C024,HR Specialist,HR,LinkedIn,Recruiter B,2025-01-19,,,,,,31154,21,1113
+C025,Sales Executive,Sales,LinkedIn,Recruiter D,2025-03-16,,,,,,35539,7,483
+C026,HR Specialist,HR,Agency,Recruiter B,2025-01-25,2025-01-30,2025-02-01,2025-02-06,,,54736,5,310
+C027,Sales Executive,Sales,Careers Page,Recruiter C,2025-01-08,,,,,,50880,2,82
+C028,Marketing Specialist,Marketing,Agency,Recruiter B,2025-02-20,,,,,,49738,3,150
+C029,Sales Executive,Sales,LinkedIn,Recruiter D,2025-03-05,,,,,,57643,17,816
+C030,HR Specialist,HR,Agency,Recruiter C,2025-01-17,,,,,,48589,15,525
+C031,HR Specialist,HR,Referral,Recruiter C,2025-02-06,,,,,,61216,15,900
+C032,HR Specialist,HR,Referral,Recruiter C,2025-03-04,2025-03-06,2025-03-13,2025-03-16,2025-03-20,2025-04-01,81885,19,1159
+C033,Software Engineer,IT,Naukri,Recruiter A,2025-01-02,2025-01-03,,,,,42533,17,1156
+C034,Data Analyst,Analytics,Naukri,Recruiter A,2025-02-19,,,,,,38716,8,520
+C035,HR Specialist,HR,Referral,Recruiter C,2025-01-08,,,,,,34495,15,615
+C036,Data Analyst,Analytics,Referral,Recruiter A,2025-03-07,2025-03-10,,,,,58312,23,1173
+C037,Data Analyst,Analytics,Referral,Recruiter B,2025-03-11,2025-03-15,2025-03-20,2025-03-25,,,79156,8,264
+C038,Sales Executive,Sales,Careers Page,Recruiter B,2025-02-16,2025-02-18,2025-02-25,2025-03-01,,,51136,20,1140
+C039,Marketing Specialist,Marketing,Naukri,Recruiter A,2025-03-31,,,,,,81990,10,410
+C040,Data Analyst,Analytics,LinkedIn,Recruiter B,2025-01-01,2025-01-02,2025-01-08,2025-01-14,2025-01-20,,89638,4,164
+C041,Marketing Specialist,Marketing,Agency,Recruiter C,2025-03-27,2025-03-31,2025-04-06,2025-04-11,2025-04-14,,85769,17,850
+C042,HR Specialist,HR,Referral,Recruiter B,2025-01-23,2025-01-27,,,,,32849,21,1260
+C043,Software Engineer,IT,Naukri,Recruiter D,2025-02-27,2025-03-01,2025-03-03,,,,79115,21,1113
+C044,Software Engineer,IT,Naukri,Recruiter C,2025-02-02,2025-02-05,2025-02-07,,,,68304,9,351
+C045,Marketing Specialist,Marketing,Referral,Recruiter B,2025-01-13,2025-01-14,2025-01-17,2025-01-23,,,79049,11,605
+C046,Software Engineer,IT,Naukri,Recruiter A,2025-01-07,2025-01-12,,,,,41338,5,270
+C047,HR Specialist,HR,Careers Page,Recruiter B,2025-02-05,2025-02-08,,,,,78816,4,260
+C048,Marketing Specialist,Marketing,LinkedIn,Recruiter A,2025-01-12,2025-01-13,,,,,32914,10,590
+C049,Sales Executive,Sales,LinkedIn,Recruiter D,2025-03-30,2025-03-31,,,,,43923,13,624
+C050,Sales Executive,Sales,LinkedIn,Recruiter D,2025-03-19,2025-03-23,2025-03-25,2025-03-30,2025-04-03,2025-04-12,70419,22,1144
+C051,Marketing Specialist,Marketing,LinkedIn,Recruiter A,2025-02-22,2025-02-25,2025-03-01,2025-03-04,2025-03-09,,78136,11,506
+C052,Data Analyst,Analytics,Careers Page,Recruiter A,2025-01-09,,,,,,49065,3,102
+C053,Software Engineer,IT,Careers Page,Recruiter D,2025-01-08,2025-01-09,2025-01-15,,,,55731,5,175
+C054,Marketing Specialist,Marketing,Agency,Recruiter B,2025-02-23,,,,,,55289,20,1360
+C055,Marketing Specialist,Marketing,Agency,Recruiter A,2025-01-13,2025-01-18,2025-01-20,,,,72918,2,64
+C056,HR Specialist,HR,Referral,Recruiter C,2025-03-04,2025-03-09,2025-03-15,2025-03-21,2025-03-27,,50559,23,1150
+C057,Marketing Specialist,Marketing,Referral,Recruiter C,2025-02-05,2025-02-07,,,,,36190,10,430
+C058,Marketing Specialist,Marketing,LinkedIn,Recruiter D,2025-02-23,2025-02-24,,,,,37114,13,507
+C059,Sales Executive,Sales,Referral,Recruiter A,2025-01-08,2025-01-13,2025-01-15,2025-01-20,2025-01-24,2025-02-03,86254,18,684
+C060,Sales Executive,Sales,Careers Page,Recruiter C,2025-03-18,2025-03-23,2025-03-30,,,,35713,20,680
+C061,Data Analyst,Analytics,LinkedIn,Recruiter C,2025-01-10,,,,,,53793,14,476
+C062,HR Specialist,HR,LinkedIn,Recruiter B,2025-01-18,,,,,,77280,12,600
+C063,Software Engineer,IT,LinkedIn,Recruiter A,2025-01-27,2025-02-02,2025-02-07,2025-02-09,2025-02-15,2025-03-06,39860,7,224
+C064,Marketing Specialist,Marketing,Careers Page,Recruiter B,2025-02-06,,,,,,83330,18,900
+C065,HR Specialist,HR,LinkedIn,Recruiter B,2025-02-20,2025-02-22,2025-02-27,,,,77198,9,612
+C066,Data Analyst,Analytics,Naukri,Recruiter A,2025-02-23,,,,,,58538,19,779
+C067,Marketing Specialist,Marketing,Referral,Recruiter D,2025-02-26,2025-03-04,2025-03-07,2025-03-11,,,83682,8,536
+C068,Data Analyst,Analytics,Referral,Recruiter A,2025-02-07,2025-02-08,2025-02-15,2025-02-17,2025-02-22,,34637,24,1104
+C069,Sales Executive,Sales,Careers Page,Recruiter D,2025-01-10,,,,,,51833,18,882
+C070,Data Analyst,Analytics,Careers Page,Recruiter C,2025-01-06,2025-01-09,2025-01-13,,,,36254,24,1080
+C071,Sales Executive,Sales,Agency,Recruiter A,2025-01-04,2025-01-07,,,,,63434,19,912
+C072,Data Analyst,Analytics,Careers Page,Recruiter A,2025-02-11,2025-02-13,2025-02-15,2025-02-22,2025-02-25,2025-03-14,46282,10,550
+C073,Software Engineer,IT,LinkedIn,Recruiter C,2025-03-04,2025-03-05,2025-03-09,,,,80428,21,924
+C074,Sales Executive,Sales,Naukri,Recruiter C,2025-03-28,2025-03-30,,,,,34621,20,720
+C075,Sales Executive,Sales,Agency,Recruiter D,2025-01-18,2025-01-20,2025-01-22,2025-01-24,2025-01-27,2025-02-14,77915,18,756
+C076,Sales Executive,Sales,LinkedIn,Recruiter C,2025-01-10,,,,,,89500,19,1235
+C077,HR Specialist,HR,Naukri,Recruiter A,2025-03-24,2025-03-26,2025-03-30,,,,40167,14,490
+C078,HR Specialist,HR,LinkedIn,Recruiter D,2025-02-22,2025-02-28,2025-03-07,2025-03-09,2025-03-13,2025-03-20,65358,9,594
+C079,Sales Executive,Sales,Naukri,Recruiter D,2025-03-16,,,,,,71605,23,1357
+C080,HR Specialist,HR,Agency,Recruiter D,2025-03-07,2025-03-13,2025-03-16,2025-03-23,,,56386,21,1302
+C081,Sales Executive,Sales,LinkedIn,Recruiter B,2025-02-16,,,,,,42941,7,462
+C082,Sales Executive,Sales,Agency,Recruiter A,2025-03-18,2025-03-22,2025-03-25,2025-03-31,2025-04-03,2025-04-11,38512,6,228
+C083,Software Engineer,IT,LinkedIn,Recruiter A,2025-01-15,2025-01-21,2025-01-26,2025-01-31,,,72929,15,600
+C084,Sales Executive,Sales,Naukri,Recruiter D,2025-02-04,,,,,,66159,23,1334
+C085,HR Specialist,HR,Agency,Recruiter A,2025-01-14,,,,,,88658,22,1452
+C086,Software Engineer,IT,Agency,Recruiter D,2025-03-19,2025-03-20,2025-03-23,,,,73303,9,612
+C087,Marketing Specialist,Marketing,Agency,Recruiter C,2025-02-07,2025-02-09,2025-02-16,2025-02-22,2025-02-26,2025-03-09,31970,7,245
+C088,Data Analyst,Analytics,Agency,Recruiter D,2025-03-05,2025-03-06,,,,,89379,8,448
+C089,HR Specialist,HR,Careers Page,Recruiter B,2025-01-27,,,,,,68141,5,255
+C090,Marketing Specialist,Marketing,Naukri,Recruiter A,2025-03-15,2025-03-19,,,,,36359,21,924
+C091,Marketing Specialist,Marketing,Careers Page,Recruiter D,2025-02-16,2025-02-19,,,,,46478,20,1300
+C092,Software Engineer,IT,Naukri,Recruiter B,2025-01-27,2025-02-02,2025-02-09,,,,42999,24,1320
+C093,Sales Executive,Sales,Agency,Recruiter D,2025-03-31,2025-04-04,2025-04-08,,,,49915,13,845
+C094,Marketing Specialist,Marketing,Referral,Recruiter C,2025-02-06,,,,,,82329,18,1026
+C095,HR Specialist,HR,Naukri,Recruiter C,2025-02-20,,,,,,74327,10,510
+C096,Marketing Specialist,Marketing,LinkedIn,Recruiter C,2025-01-21,2025-01-22,2025-01-29,,,,67430,20,1380
+C097,HR Specialist,HR,Careers Page,Recruiter C,2025-02-22,2025-02-27,,,,,62409,10,640
+C098,HR Specialist,HR,Referral,Recruiter C,2025-03-31,,,,,,38577,8,376
+C099,Software Engineer,IT,Naukri,Recruiter A,2025-01-17,2025-01-23,2025-01-25,,,,31990,21,735
+C100,HR Specialist,HR,LinkedIn,Recruiter D,2025-01-29,2025-01-30,2025-02-04,2025-02-06,,,79840,21,1071
